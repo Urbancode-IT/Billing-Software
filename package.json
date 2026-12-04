@@ -115,9 +115,9 @@
     "verify:release": "node backend/tools/scripts/verify-release.mjs"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.6.0",
+    "@electric-sql/pglite": "^0.6.1",
     "@fontsource/inter": "^5.3.0",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "express": "^5.3.0",
     "fflate": "^0.8.3",
     "html2canvas": "^1.4.1",
